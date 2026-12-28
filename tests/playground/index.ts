@@ -95,7 +95,7 @@ async function ucThrottledApiCall(once = false) {
 ucThrottledApiCall.description = 'Check Switcher using remote API with throttle';
 
 // Requires remote API
-async function ucSnapshotUpdate(once = false) {
+async function ucSnapshotUpdate(_once = false) {
     await setupSwitcher(false);
     await sleep(2000);
 
@@ -104,7 +104,7 @@ async function ucSnapshotUpdate(once = false) {
 ucSnapshotUpdate.description = 'Check if a snapshot update is available';
 
 // Does not require remote API
-async function ucAsyncCall(once = false) {
+async function ucAsyncCall(_once = false) {
     await setupSwitcher(true);
     const switcher = Client.getSwitcher(SWITCHER_KEY);
 
@@ -117,7 +117,7 @@ async function ucAsyncCall(once = false) {
 ucAsyncCall.description = 'Demonstrate sync and async isItOnBool usage';
 
 // Does not require remote API
-async function ucBypasser(once = false) {
+async function ucBypasser(_once = false) {
     await setupSwitcher(true);
     const switcher = Client.getSwitcher(SWITCHER_KEY);
 
