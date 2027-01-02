@@ -14,6 +14,10 @@ A Deno SDK for Switcher API
 
 </div>
 
+> **Module sunset notice**
+>
+> With Deno reaching its end-of-life, this module will no longer be actively maintained and will not receive further updates.
+
 ***
 
 ![Switcher API: Deno Client: Cloud-based Feature Flag API](https://github.com/switcherapi/switcherapi-assets/blob/master/logo/switcherapi_deno_client.png)
